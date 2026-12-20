@@ -1,0 +1,11 @@
+/target
+/downloads
+admin-token.txt
+fgsitube-config.json
+frontend/node_modules
+data/
+*.cookies.txt
+sessions.json
+frontend/dist/
+frontend/public/*.png
+frontend/public/*.ico
